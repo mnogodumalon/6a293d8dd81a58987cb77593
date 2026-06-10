@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "beitragsplanung",
+      "app_id": "6a293d80ecf328cb2f2d70f6",
+      "path": "/rest/apps/6a293d80ecf328cb2f2d70f6/records",
+      "allowed_fields": [
+        "titel",
+        "inhalt",
+        "veroeffentlichungsdatum",
+        "kanaele",
+        "format",
+        "status",
+        "hashtags",
+        "anmerkungen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Beitragsplanung — Formular"
+    },
+    {
+      "entity": "kanaele",
+      "app_id": "6a293d7da97df956f42598ca",
+      "path": "/rest/apps/6a293d7da97df956f42598ca/records",
+      "allowed_fields": [
+        "kanalname",
+        "plattform",
+        "zielgruppe",
+        "verantwortlich_vorname",
+        "verantwortlich_nachname"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kanäle — Formular"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Beitragsplanung": {
+      "placeholders_set": 7,
+      "defaults_keys": ["veroeffentlichungsdatum", "status"],
+      "computed_keys": [],
+      "reason": "Inhaltsplanungs-Entität ohne numerische oder berechenbare Felder – reine Texterfassung mit Zeitplanung und Kategorisierung, keine Preise oder Mengen"
+    },
+    "Kanäle": {
+      "placeholders_set": 5,
+      "defaults_keys": ["plattform"],
+      "computed_keys": [],
+      "reason": "Stammdaten der Social-Media-Kanäle – keine numerischen Felder, keine Applookup-Ketten, keine Berechnung nötig"
+    }
+  }
+}

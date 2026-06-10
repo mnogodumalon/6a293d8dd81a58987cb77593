@@ -1,0 +1,18 @@
+{
+  "BeitragsplanungDialog.tsx": {
+    "titel": "z. B. Sommerkampagne 2026",
+    "inhalt": "Schreib deinen Text hier – Emojis, Links, Zitate willkommen",
+    "veroeffentlichungsdatum": "Wann soll es live gehen?",
+    "kanaele": "Wähle ein oder mehrere Kanäle",
+    "format": "z. B. Bild, Video, Story",
+    "hashtags": "z. B. #SocialMedia #Marketing",
+    "anmerkungen": "Besonderheiten, Ideen für Bilder, Team-Notizen..."
+  },
+  "KanaeleDialog.tsx": {
+    "kanalname": "z. B. Marketing-Account",
+    "plattform": "Wähle eine Plattform",
+    "zielgruppe": "Zielgruppe, Tonalität, Besonderheiten...",
+    "verantwortlich_vorname": "z. B. Max",
+    "verantwortlich_nachname": "z. B. Mustermann"
+  }
+}

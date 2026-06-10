@@ -1,0 +1,3 @@
+- Beitragsplanung (beitragsplanung): titel[string/text], inhalt[string/textarea], veroeffentlichungsdatum[date/datetimeminute], kanaele[multipleapplookup/select], format[lookup/select], status[lookup/select], hashtags[string/text], anmerkungen[string/textarea], medien[file]
+  → kanaele links to app_id 6a293d7da97df956f42598ca
+- Kanäle (kanaele): kanalname[string/text], plattform[lookup/select], zielgruppe[string/textarea], verantwortlich_vorname[string/text], verantwortlich_nachname[string/text]
